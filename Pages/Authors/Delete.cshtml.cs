@@ -24,7 +24,7 @@ namespace Stoia_Iulia_Lab2.Pages.Authors
 
         public async Task<IActionResult> OnGetAsync(int? id)
         {
-            if (id == null)
+            if (id == null || _context.Author == null)
             {
                 return NotFound();
             }
@@ -44,7 +44,7 @@ namespace Stoia_Iulia_Lab2.Pages.Authors
 
         public async Task<IActionResult> OnPostAsync(int? id)
         {
-            if (id == null)
+            if (id == null || _context.Author == null)
             {
                 return NotFound();
             }

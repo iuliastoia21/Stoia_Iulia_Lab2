@@ -30,7 +30,7 @@ namespace Stoia_Iulia_Lab2.Pages.Authors
         // For more information, see https://aka.ms/RazorPagesCRUD.
         public async Task<IActionResult> OnPostAsync()
         {
-            if (!ModelState.IsValid)
+            if (!ModelState.IsValid || _context.Author == null || Author == null)
             {
                 return Page();
             }

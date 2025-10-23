@@ -23,7 +23,10 @@ namespace Stoia_Iulia_Lab2.Pages.Authors
 
         public async Task OnGetAsync()
         {
-            Author = await _context.Author.ToListAsync();
+            if (_context.Author != null)
+            {
+                Author = await _context.Author.ToListAsync();
+            }
         }
     }
 }
